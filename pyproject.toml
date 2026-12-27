@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "portwatch"
+version = "1.0.0"
+description = "Zero-dependency cross-platform local port & process inspector, killer, and live web monitor."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [{name = "Ansh"}]
+keywords = ["ports", "netstat", "lsof", "ss", "cli", "devtools", "networking", "dashboard"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Topic :: System :: Networking :: Monitoring",
+]
+
+[project.scripts]
+portwatch = "portwatch.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["portwatch*"]
